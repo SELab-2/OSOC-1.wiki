@@ -1,11 +1,12 @@
-# Prerequisites
+# Setting up postgres
 
-Before starting, please make sure you have the following installed on your device:
+To run the database used for the backend, you can use either a docker container or just run postgres locally.
 
-* [docker](https://docs.docker.com/get-docker/)
-* [openJDK 17](https://jdk.java.net/17/)
+If you want to run the postgres database locally, please go directly to the [postgres](#setting-up-the-postgres-database) setup.
 
-# Setting up the docker container
+## Setting up the docker container
+
+Before starting, please make sure [docker](https://docs.docker.com/get-docker/) is installed on your device.
 
 _Note: It doesn't matter whether you do this in a windows command prompt or a linux terminal as long as the docker is running on port 5432 on your device.
 This is helpfull if you are using WSL 1 so you don't have to upgrade to WSL 2 just so you can link docker to your WSL. If you are running this in command prompt, make sure you remove the sudo before running it._
@@ -32,7 +33,14 @@ Note: restarting your device will stop the docker image but will not delete the 
 sudo docker container start osoc_postgres_container_local_dev
 ```
 
+## Setting up the postgres database
+
+Please make sure [postgres](https://www.postgresql.org/download/) is installed on your device.
+
+
 # Setting up the backend
+
+Please make sure [openJDK 17](https://jdk.java.net/17/) is installed on your device.
 
 Navigate to the _backend_ directory. Then we want to compile and run the backend project.
 ```shell
