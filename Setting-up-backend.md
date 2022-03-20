@@ -8,7 +8,7 @@ Before starting, please make sure you have the following installed on your devic
 # Setting up the docker container
 
 _Note: It doesn't matter whether you do this in a windows command prompt or a linux terminal as long as the docker is running on port 5432 on your device.
-This is helpfull if you are using wsl1 so you don't have to upgrade to wsl2 just so you can link docker to your wsl. If you are running this in command prompt, make sure you remove the sudo before running it._
+This is helpfull if you are using WSL 1 so you don't have to upgrade to WSL 2 just so you can link docker to your wsl. If you are running this in command prompt, make sure you remove the sudo before running it._
 
 First head into the _docker_ directory. Then we want to build a docker image based upon our Dockerfile. 
 
