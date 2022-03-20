@@ -75,7 +75,7 @@ Please make sure [Maven 3.8.5](https://maven.apache.org/download.cgi) is install
 
 Navigate to the _backend_ directory. Then we want to build the backend project using Maven.
 ```shell
-mvn -B package --file pom.xml
+sudo mvn -B package --file pom.xml
 ```
 After that, run the jar file
 ```shell
