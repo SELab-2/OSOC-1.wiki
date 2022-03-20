@@ -1,3 +1,18 @@
+# Environment variables
+
+Add the following to the end of your ~/.bashrc file. Fill out the variables with the ones that you would like to use.
+```shell
+export OSOC_DB_USERNAME=<your-db-username>
+export OSOC_DB_PASSWORD=<your-db-password>
+export OSOC_DB_DBNAME=<your-db-name>
+export OSOC_DB_URL="jdbc:postgresql://localhost:5432/$OSOC_DB_DBNAME"
+```
+
+Note: After adding the variables to the ~/.bashrc file, you should either restart your terminal or run the following
+```shell
+source ~/.bashrc
+```
+
 # Setting up postgres
 
 To run the database used for the backend, you can use either a docker container or just run postgres locally.
@@ -14,29 +29,35 @@ This is helpfull if you are using WSL 1 so you don't have to upgrade to WSL 2 ju
 First head into the _docker_ directory. Then we want to build a docker image based upon our Dockerfile. 
 
 ```shell
-sudo docker build -t osoc_postgres_image_local_dev:latest .
+sudo docker build -t osoc_postgres_image:latest .
 ```
 
-After that, we want to run the docker image in a container with the default postgres properties and expose port 5432:
+After that, we want to run the docker image in a container with the login properties and expose port 5432:
 
 ```shell
 sudo docker run -d \
-  --name osoc_postgres_container_local_dev \
+  --name osoc_postgres_container \
   -p 5432:5432 \
-  -e POSTGRES_USER=postgres \
-  -e POSTGRES_PASSWORD=postgres \
-  -e POSTGRES_DB=osoc \
-  osoc_postgres_image_local_dev:latest
+  -e POSTGRES_USER=$OSOC_DB_USERNAME \
+  -e POSTGRES_PASSWORD=$OSOC_DB_PASSWORD \
+  -e POSTGRES_DB=$OSOC_DB_DBNAME \
+  osoc_postgres_image:latest
 ```
 Note: restarting your device will stop the docker image but will not delete the container. To start the container again, you have to run
 ```shell
-sudo docker container start osoc_postgres_container_local_dev
+sudo docker container start osoc_postgres_container
 ```
 
 ## Setting up the postgres database
 
 Please make sure [postgres](https://www.postgresql.org/download/) is installed on your device.
 
+We want to create a database with the correct login properties in the postgres application.
+```shell
+sudo -u postgres psql -c "CREATE DATABASE $OSOC_DB_DBNAME;"
+sudo -u postgres psql -c "CREATE USER $OSOC_DB_USERNAME WITH ENCRYPTED PASSWORD $OSOC_DB_PASSWORD;"
+sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE $OSOC_DB_DBNAME TO $OSOC_DB_USERNAME;"
+```
 
 # Setting up the backend
 
