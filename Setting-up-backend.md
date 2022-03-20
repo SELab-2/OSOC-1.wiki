@@ -63,9 +63,23 @@ sudo -u postgres psql -c "GRANT ALL PRIVILEGES ON DATABASE $OSOC_DB_DBNAME TO $O
 
 Please make sure [openJDK 17](https://jdk.java.net/17/) is installed on your device.
 
+## Development
 Navigate to the _backend_ directory. Then we want to compile and run the backend project.
 ```shell
 ./mvnw spring-boot:run
+```
+
+## Production
+
+Please make sure [Maven 3.8.5](https://maven.apache.org/download.cgi) is installed on your device.
+
+Navigate to the _backend_ directory. Then we want to build the backend project using Maven.
+```shell
+mvn -B package --file pom.xml
+```
+After that, run the jar file
+```shell
+sudo -E java -jar {repo_dir}/backend/target/backend-0.0.1-SNAPSHOT.jar &
 ```
 
 The backend should now be available on
