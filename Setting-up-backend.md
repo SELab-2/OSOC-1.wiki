@@ -32,12 +32,14 @@ First head into the _docker_ directory. Then we want to build a docker image bas
 sudo docker build -t osoc_postgres_image:latest .
 ```
 
-After that, we want to run the docker image in a container with the login properties and expose port 5432:
+After that, we want to run the docker image in a container with the login properties and expose port 5432. 
+We want to create a volume that connects `/var/lib/postgresql/data:/var/lib/postgresql/data` so that the data doesn't get lost when the docker gets deleted.
 
 ```shell
 sudo docker run -d \
   --name osoc_postgres_container \
   -p 5432:5432 \
+  -v /var/lib/postgresql/data:/var/lib/postgresql/data \
   -e POSTGRES_USER=$OSOC_DB_USERNAME \
   -e POSTGRES_PASSWORD=$OSOC_DB_PASSWORD \
   -e POSTGRES_DB=$OSOC_DB_DBNAME \
@@ -71,11 +73,11 @@ Navigate to the _backend_ directory. Then we want to compile and run the backend
 
 ## Production
 
-Please make sure [Maven 3.8.5](https://maven.apache.org/download.cgi) is installed on your device.
+Please make sure [Maven 3.8.4](https://archive.apache.org/dist/maven/maven-3/3.8.4/binaries/) is installed on your device.
 
 Navigate to the _backend_ directory. Then we want to build the backend project using Maven.
 ```shell
-sudo mvn -B package --file pom.xml
+mvn -B package --file pom.xml
 ```
 After that, run the jar file
 ```shell
