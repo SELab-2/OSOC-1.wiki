@@ -24,7 +24,7 @@ If you want to run the postgres database locally, please go directly to the [pos
 Before starting, please make sure [docker](https://docs.docker.com/get-docker/) is installed on your device.
 
 _Note: It doesn't matter whether you do this in a windows command prompt or a linux terminal as long as the docker is running on port 5432 on your device.
-This is helpfull if you are using WSL 1 so you don't have to upgrade to WSL 2 just so you can link docker to your WSL. If you are running this in command prompt, make sure you remove the sudo before running it._
+This is helpful if you are using WSL 1 so you don't have to upgrade to WSL 2 just so you can link docker to your WSL. If you are running this in command prompt, make sure you remove the sudo before running it._
 
 First head into the _docker_ directory. Then we want to build a docker image based upon our Dockerfile. 
 
