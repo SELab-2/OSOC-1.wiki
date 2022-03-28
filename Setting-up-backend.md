@@ -114,7 +114,7 @@ Change the role of the correct row to 0 and the submit using ctrl+enter or using
 
 ## Production
 ### Without docker
-If you are just using postgresql, then you should run and only follow the [lasts few steps](#postgresql-statements).
+If you are just using postgresql, then you should run the following and only follow the [lasts few steps](#postgresql-statements).
 ```shell 
 psql -U $OSOC_DB_USERNAME $OSOC_DB_DBNAME -W
 ```
