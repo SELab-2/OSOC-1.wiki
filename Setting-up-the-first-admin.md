@@ -1,5 +1,3 @@
-# Setting up the first admin
-
 Please make sure a user had been created using the register page or using the POST method onto https://localhost:8080/api/users.
 This is to create the first admin in the database since there is no other admin that can grant a user the admin role.
 
