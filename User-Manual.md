@@ -31,7 +31,7 @@ When clicking the `Open Edition` button, you will be able to view different edit
 
 # Projects Page
 
-The projects page consists of two parts. The projects list and the students list. An admin can create a new project by clicking the 'create new project' button top right. An admin can also edit or delete (delete action is currently broken) projects by clicking the edit icon next to the name of a project. This is also how you can change the assigned coaches and add, edit or remove positions.
+The projects page consists of two parts. The projects list and the students list. An admin can create a new project by clicking the 'create new project' button top right. An admin can also edit or delete (delete action is currently broken) projects by clicking the edit icon next to the name of a project. This is also how you can change the assigned coaches and add, edit or remove positions. To create a position with a new skill, simply type in the skill name and press enter instead of selecting an existing skill.
 
 To assign a student to a project, simply drag the student onto the project, a popup message will ask you to choose a position and give a reason for the assignment. To remove a student from a project, simply click the red X-mark next to the student, a popup will appear to ask you for confirmation.
 
