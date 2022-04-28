@@ -31,9 +31,24 @@ When clicking the `Open Edition` button, you will be able to view different edit
 
 # Projects Page
 
+The projects page consists of two parts. The projects list and the students list. An admin can create a new project by clicking the 'create new project' button top right. An admin can also edit or delete (delete action is currently broken) projects by clicking the edit icon next to the name of a project. This is also how you can change the assigned coaches and add, edit or remove positions.
+
+To assign a student to a project, simply drag the student onto the project, a popup message will ask you to choose a position and give a reason for the assignment. To remove a student from a project, simply click the red X-mark next to the student, a popup will appear to ask you for confirmation.
+
+You can search a project by name simply by typing into the search bar at the top and pressing enter or clicking the magnifying glass.
+
+The sidebar with student results allows searching by name in the same way, as well as presenting the user with quite a few filter options. Simply changing one of the filter options will automatically apply the filter. Assigning or removing a student to or from a project will also update this list if the relevant filter is turned on.
+
 # Students Page
 
-This page is highly WIP and does not work correctly.
+This page is currently a WIP and only basic features are present.
+
+To select a student, simply drag the student onto the main window from the left sidebar.
+Once a student is selected, each coach can give a suggestion for this student including a motivation by using the controls at the top right.
+An admin can use the extra controls to set a final status for each student.
+
+The same sidebar as on the projects page is present here. It will also automatically update if you change the status of a student or add a suggestion to a student.
+
 
 # Important Notes
 
