@@ -6,6 +6,7 @@ export OSOC_DB_USERNAME=<your-db-username>
 export OSOC_DB_PASSWORD=<your-db-password>
 export OSOC_DB_DBNAME=<your-db-name>
 export OSOC_DB_URL="jdbc:postgresql://localhost:5432/$OSOC_DB_DBNAME"
+export OSOC_SCHEME=https
 ```
 
 Note: After adding the variables to the ~/.bashrc file, you should either restart your terminal or run the following
