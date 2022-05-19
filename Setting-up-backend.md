@@ -2,6 +2,7 @@
 
 Add the following to the end of your ~/.bashrc file. Fill out the variables with the ones that you would like to use.
 In production, `OSOC_GMAIL_ADDRESS` should be set to a gmail address owned by OSOC and `OSOC_GMAIL_APP_PASSWORD` should contain the app password of that gmail account. How to get an app password is explained in the following help page: [App Passwords](https://support.google.com/mail/answer/185833?hl=en).
+In development you can use your own gmail address here.
 ```shell
 export OSOC_DB_USERNAME=<your-db-username>
 export OSOC_DB_PASSWORD=<your-db-password>
