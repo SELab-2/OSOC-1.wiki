@@ -1,12 +1,15 @@
 # Environment variables
 
 Add the following to the end of your ~/.bashrc file. Fill out the variables with the ones that you would like to use.
+In production, `OSOC_GMAIL_ADDRESS` should be set to a gmail address owned by OSOC and `OSOC_GMAIL_APP_PASSWORD` should contain the app password of that gmail account. How to get an app password is explained in the following help page: [App Passwords](https://support.google.com/mail/answer/185833?hl=en).
 ```shell
 export OSOC_DB_USERNAME=<your-db-username>
 export OSOC_DB_PASSWORD=<your-db-password>
 export OSOC_DB_DBNAME=<your-db-name>
 export OSOC_DB_URL="jdbc:postgresql://localhost:5432/$OSOC_DB_DBNAME"
 export OSOC_SCHEME=https
+export OSOC_GMAIL_ADDRESS=<gmail-address>
+export OSOC_GMAIL_APP_PASSWORD=<app-password>
 ```
 
 Note: After adding the variables to the ~/.bashrc file, you should either restart your terminal or run the following
