@@ -9,7 +9,7 @@ export OSOC_DB_PASSWORD=<your-db-password>
 export OSOC_DB_DBNAME=<your-db-name>
 export OSOC_DB_URL="jdbc:postgresql://localhost:5432/$OSOC_DB_DBNAME"
 export OSOC_SCHEME=https
-export OSOC_URL=sel2-1.ugent.be
+export OSOC_URL=https://sel2-1.ugent.be
 export OSOC_GMAIL_ADDRESS=<gmail-address>
 export OSOC_GMAIL_APP_PASSWORD=<app-password>
 ```
