@@ -43,5 +43,5 @@ sudo docker exec -it <container-name> psql -U $OSOC_DB_USERNAME $OSOC_DB_DBNAME 
 After that, we want to list all the users to get their ids and assign the admin role to the correct user using the corresponding id.
 ```shell
 SELECT * FROM account;
-UPDATE account SET role=0 WHERE id='<id>';
+UPDATE account SET role=0 WHERE username='<username>';
 ```
