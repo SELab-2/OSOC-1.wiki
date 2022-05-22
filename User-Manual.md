@@ -49,3 +49,7 @@ Once a student is selected, each coach can give a suggestion for this student in
 An admin can use the extra controls to set a final status for each student.
 
 The same sidebar as on the projects page is present here. It will also automatically update if you change the status of a student or add a suggestion to a student.
+
+# Communications Page
+
+This page shows all messages send to all students. At the top, two buttons allow you to either download the current table or to add a new communication. You can search this table by name, the download file will also be updated to only include the filtered results.
