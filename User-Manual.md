@@ -18,6 +18,8 @@ The users page is accessible by Admins and Coaches, however only Admins will be 
 
 You can also search for users by name. To do this, click the magnifying glass next to the **Name** header and fill in the name of the user. This search is case-insensitive. To close this search bar, click on the red X.
 
+It is also possible to send an invite by e-mail from this page by using the controls at the top of this page.
+
 # Editions Page
 
 The editions page is only accessible by admins and makes it possible to view previous editions. The current edition will be marked with an `active` flag and will always be the first edition listed. You can delete editions by clicking the red trashcan icon.
