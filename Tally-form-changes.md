@@ -1,4 +1,4 @@
-When the tally form is changed, you will have to update some hardcoded keys in the backend and frontend. 
+When the tally form is changed, you might have to update some hardcoded keys in the backend and frontend.
 
 These keys can be found in ```backend/src/main/kotlin/be/osoc/team1/backend/util/TallyDeserializer.kt``` on the backend.
 ```kotlin
