@@ -26,7 +26,6 @@ It is also possible to send an invite by e-mail from this page by using the cont
 
 <img src="https://user-images.githubusercontent.com/15368970/169713192-1dd14b9f-440d-41e2-8032-7565737413ab.png" alt="" width="700"/>
 
-
 # Editions Page
 
 The editions page is only accessible by admins and makes it possible to view previous editions. The current edition will be marked with an `active` flag and will always be the first edition listed. You can delete editions by clicking the red trashcan icon.
@@ -34,6 +33,8 @@ The editions page is only accessible by admins and makes it possible to view pre
 You can create a new edition by pressing the `plus`-icon. This will open a form where you can input the name of this new edition. There is however no ability to update the current active edition, as this is something that has many consequences and we are not sure if we can trust all the admins with this kind of power. Follow the `Set an active edition` wiki post to do this.
 
 When clicking the `Open Edition` button, you will be able to view different editions. This button updates the "currently looking at..." edition of the application. Route through this edition by using the links in the header.
+
+<img src="https://user-images.githubusercontent.com/15368970/169713713-81d0fb0e-7049-4f9a-86b6-e6ba1d9a22cc.png" alt="" width="700"/>
 
 # Projects Page
 
