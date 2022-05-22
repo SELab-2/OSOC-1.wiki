@@ -6,6 +6,8 @@ Before being able to log in, you need to make sure you have a valid account, eit
 
 Once you are logged in, you will be rerouted to a waiting page if your account is disabled, otherwise you will be routed to the projects page.
 
+<img src="https://user-images.githubusercontent.com/15368970/169713570-b5fe8f2e-0f03-43ff-ba22-f74c8b473741.png" alt="" width="700"/>
+
 # Register Page
 
 The register page is accessible through the link in the login page or by visiting https://sel2-1.ugent.be/register. Here you can create a new user by filling in the required form fields.
