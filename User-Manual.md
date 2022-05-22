@@ -36,6 +36,10 @@ You can search a project by name simply by typing into the search bar at the top
 
 The sidebar with student results allows searching by name in the same way, as well as presenting the user with quite a few filter options. Simply changing one of the filter options will automatically apply the filter. Assigning or removing a student to or from a project will also update this list if the relevant filter is turned on.
 
+## Conflicts view
+
+By clicking on the 'show conflicts' button, the main part of the screen will switch from showing all projects to showing a list of students with more than one assignment to the right of the page. Clicking on one of these students will show all the projects this student is assigned to, as well as giving all students on those projects that have more than one assignment a red background. To make it easier to re-assign students, projects won't disappear from this list when you un-assign the conflicting student, this allows users to add a new student as a  replacement. Once a student has only one assignment left, you can remove the student from the conflicts list by clicking the x-mark next to the name in the list to the right. The projects and students list of course updates in real-time to show any new conflicts emerging.
+
 # Students Page
 
 To select a student, simply click on the student or drag the student onto the main window from the left sidebar.
