@@ -52,6 +52,8 @@ The sidebar with student results allows searching by name in the same way, as we
 
 By clicking on the 'show conflicts' button, the main part of the screen will switch from showing all projects to showing a list of students with more than one assignment to the right of the page. Clicking on one of these students will show all the projects this student is assigned to, as well as giving all students on those projects that have more than one assignment a red background. To make it easier to re-assign students, projects won't disappear from this list when you un-assign the conflicting student, this allows users to add a new student as a  replacement. Once a student has only one assignment left, you can remove the student from the conflicts list by clicking the x-mark next to the name in the list to the right. The projects and students list of course updates in real-time to show any new conflicts emerging.
 
+<img src="https://user-images.githubusercontent.com/15368970/169713760-df58b20f-7379-45a4-add2-e64c6edc1e7d.png" alt="" width="700"/>
+
 # Students Page
 
 To select a student, simply click on the student or drag the student onto the main window from the left sidebar.
