@@ -2,7 +2,7 @@
 
 The login page is located at https://sel2-1.ugent.be/login. We only support logging in with email.
 
-Before being able to log in, you need to make sure you have a valid account, either by registering one yourself or using one that has been provided to you.
+Before being able to log in, you need to make sure you have a valid account, either by registering one yourself or using one that has been provided to you. A forgot password option is present and will send an e-mail with a link to reset your password.
 
 Once you are logged in, you will be rerouted to a waiting page if your account is disabled, otherwise you will be routed to the projects page.
 
