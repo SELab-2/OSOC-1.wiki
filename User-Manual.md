@@ -59,6 +59,8 @@ An admin can use the extra controls to set a final status for each student.
 
 The same sidebar as on the projects page is present here. It will also automatically update if you change the status of a student or add a suggestion to a student.
 
+<img src="https://user-images.githubusercontent.com/15368970/169713626-e44846e2-7570-42a0-af8f-cb32473f1af1.png" alt="" width="700"/>
+
 # Communications Page
 
 This page shows all messages send to all students. At the top, two buttons allow you to either download the current table or to add a new communication. You can search this table by name, the download file will also be updated to only include the filtered results.
