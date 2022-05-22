@@ -20,7 +20,7 @@ You can also search for users by name. To do this, click the magnifying glass ne
 
 It is also possible to send an invite by e-mail from this page by using the controls at the top of this page.
 
-<img src="https://user-images.githubusercontent.com/15368970/169713192-1dd14b9f-440d-41e2-8032-7565737413ab.png" alt="" data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="700"/>
+<img src="https://user-images.githubusercontent.com/15368970/169713192-1dd14b9f-440d-41e2-8032-7565737413ab.png" alt="" width="700"/>
 
 
 # Editions Page
@@ -40,6 +40,8 @@ To assign a student to a project, simply drag the student onto the project, a po
 You can search a project by name simply by typing into the search bar at the top and pressing enter or clicking the magnifying glass.
 
 The sidebar with student results allows searching by name in the same way, as well as presenting the user with quite a few filter options. Simply changing one of the filter options will automatically apply the filter. Assigning or removing a student to or from a project will also update this list if the relevant filter is turned on.
+
+<img src="https://user-images.githubusercontent.com/15368970/169713436-ff0ab47c-25bb-49c9-b7d0-921962267bef.png" alt="" width="700"/>
 
 ## Conflicts view
 
