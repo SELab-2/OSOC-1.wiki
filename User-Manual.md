@@ -12,6 +12,8 @@ The register page is accessible through the link in the login page or by visitin
 
 Once you have successfully created an account, you will be rerouted back to the login page where you can fill in those credentials and start using the application.
 
+<img src="https://user-images.githubusercontent.com/15368970/169713527-32dbf07f-932c-4346-95fa-7f452c016190.png" alt="" width="700"/>
+
 # Users Page
 
 The users page is accessible by Admins and Coaches, however only Admins will be able to change the roles of users by changing the value of the select box in the right-most column of the table.
